@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="8dp" android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <EditText android:id="@+id/etTitle" android:hint="Title" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/etDesc" android:hint="Description" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/etLocation" android:hint="Location (e.g. Kisumu)" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/etQty" android:hint="Required quantity" android:inputType="number" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <Button android:id="@+id/btnCreateRequest" android:text="Create Request" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRequests"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
